@@ -27,7 +27,7 @@
     "eslint": "^8.15.0",
     "eslint-config-google": "^0.14.0",
     "firebase-functions-test": "^3.4.1",
-    "glob": "14.0.2"
+    "glob": "14.0.6"
   },
   "private": true,
   "overrides": {
@@ -42,7 +42,7 @@
     "follow-redirects": "1.16.2",
     "jws": "4.0.1",
     "node-forge": "1.4.1",
-    "glob": "14.0.2",
+    "glob": "14.0.6",
     "@tootallnate/once": "2.0.1",
     "brace-expansion": "2.1.7",
     "minimatch": {
